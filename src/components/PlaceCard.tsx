@@ -110,13 +110,14 @@ const PlaceCard: React.FC<PlaceCardProps> = ({ place, onPress }) => {
           </View>
         ) : (
           <View style={styles.placeholderContainer}>
-            <Text style={styles.placeholderText}>
+            {/* <Text style={styles.placeholderText}>
               {place.category === 'beach' ? '🏖️' : 
                place.category === 'camps' ? '⛺' : 
                place.category === 'hotel' ? '🏨' : 
                place.category === 'sauna' ? '🧖' : '📍'}
             </Text>
-            <Text style={styles.placeholderSubtext}>No Image Available</Text>
+            <Text style={styles.placeholderSubtext}>No Image Available</Text> */}
+            <Image source={require('../assets/natouristPlaceholder.jpg')} resizeMode='stretch' style={{ width: '100%', height: '100%' }} />
           </View>
         )}
       </View>
