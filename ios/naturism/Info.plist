@@ -83,7 +83,7 @@
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>This app needs access to your location to show nearby naturist places and calculate distances.</string>
 	<key>NSUserTrackingUsageDescription</key>
-	<string>This allows us to show you more relevant ads and support the app. You can change this anytime in Settings.</string>
+	<string>This app track usage by collecting analytics data.</string>
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UIAppFonts</key>
